@@ -2,7 +2,9 @@
 
 Live: https://stillwood-main.vercel.app
 
-Every change pushed to `main` goes online by itself. The `public` folder is the website; nothing else in here is shown to visitors.
+The `public` folder is the website; nothing else in here is shown to visitors.
+
+To put a change online: push it to `main`, then make a new production deployment of the Vercel project `stillwood` from this repository. If you connect this repository in Vercel (project, Settings, Git), that happens by itself with every push.
 
 ## public
 The finished site. There is no build step: Vercel shows the `public` folder as it is.
