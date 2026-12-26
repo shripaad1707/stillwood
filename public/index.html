@@ -1,0 +1,230 @@
+<!doctype html>
+<!--
+  Stillwood, a concept website developed by Shripaad Koduri. Design and code (c) 2026 Shripaad Koduri. All rights reserved.
+  Please do not copy or reuse it without written permission. Photos, fonts and libraries belong to their own makers.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stillwood</title>
+<meta name="description" content="Stillwood. Furniture for modern living. A concept brand.">
+<meta name="author" content="Shripaad Koduri">
+<meta name="copyright" content="Design and code © 2026 Shripaad Koduri. All rights reserved.">
+<meta name="theme-color" content="#150d08">
+<link rel="canonical" href="https://stillwood-main.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://stillwood-main.vercel.app/">
+<meta property="og:site_name" content="Stillwood">
+<meta property="og:title" content="Stillwood">
+<meta property="og:description" content="Furniture for modern living. Concept website by Shripaad Koduri.">
+<meta property="og:image" content="https://stillwood-main.vercel.app/img/share.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A tablet with furniture photos on a walnut shelf. Make it yours.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='50' fill='%232a1a10'/%3E%3Cpath d='M20 50a30 30 0 0 1 59-8c-12-1-21 1-29 8-7 6-17 6-30 3z' fill='%23f0e1cf'/%3E%3Cpath d='M80 51a30 30 0 0 1-59 9c13 2 24 1 32-6 7-6 15-6 27-5z' fill='%23f0e1cf'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/caslon-display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/crimson-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/baskervville.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/stix-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<script>
+// motion only when the visitor allows it; if the page script ever fails, everything is simply shown
+(function(h){h.classList.add('js');if(!matchMedia('(prefers-reduced-motion: reduce)').matches){h.classList.add('mo');if(!(scrollY>40))h.classList.add('opening');setTimeout(function(){if(!window.__ok)h.classList.remove('js','mo','opening')},7000)}})(document.documentElement)
+</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <mask id="wave"><rect width="100" height="100" fill="#fff"/><path d="M-6 57C14 63 34 63 46 53 58 43 74 39 106 42" fill="none" stroke="#000" stroke-width="10.5"/></mask>
+    <symbol id="mark" viewBox="0 0 100 100"><circle cx="50" cy="50" r="49" fill="currentColor" mask="url(#wave)"/></symbol>
+    <symbol id="arr" viewBox="0 0 24 24"><path d="M3 12h17M14 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v17M6 14l6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="lt" viewBox="0 0 24 24"><path d="M14.5 5.5 8 12l6.500 6.500" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="gt" viewBox="0 0 24 24"><path d="M9.500 5.500 16 12l-6.500 6.500" fill="none" stroke="currentColor" stroke-width="1.600" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="ex" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></symbol>
+    <symbol id="leaf" viewBox="0 0 48 48"><path d="M10 40C6 22 16 8 41 7 42 31 30 43 13 37M10 41c4-11 12-19 22-25" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="layers" viewBox="0 0 48 48"><path d="M24 7 42 16 24 25 6 16ZM6 24l18 9 18-9M6 32l18 9 18-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="loop" viewBox="0 0 48 48"><path d="M24 24c-4-6-7-9-12-9a9 9 0 0 0 0 18c5 0 8-3 12-9s7-9 12-9a9 9 0 0 1 0 18c-5 0-8-3-12-9Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  </defs>
+</svg>
+
+<a class="skip" href="#collections">Skip to the collections</a>
+
+<header class="top" data-top>
+  <a class="logo" href="#top" aria-label="Stillwood, back to the top"><svg aria-hidden="true"><use href="#mark"/></svg></a>
+  <nav class="nav" aria-label="Main">
+    <a href="#collections">Collections</a><a href="#spaces">Spaces</a><a href="#work">Our Work</a><a href="#about">About</a>
+  </nav>
+  <div class="top-r"><button class="burger" type="button" aria-label="Open the menu" aria-haspopup="dialog"><i></i><i></i></button><button class="pill" type="button" data-open="inquire"><span>Inquire</span><svg aria-hidden="true"><use href="#arr"/></svg></button></div>
+</header>
+
+<div class="open-ui" aria-hidden="true"><i><b></b></i><span>0%</span></div>
+
+<main id="main">
+
+<!-- 01: the tablet, and through its screen into the living room -->
+<section class="s hero cover" id="top">
+  <div class="pin"><div class="pane">
+    <div class="tab">
+      <picture><source media="(max-aspect-ratio:1/1)" srcset="img/bg-tab-p.webp"><img class="tab-still" src="img/bg-tab.webp" srcset="img/bg-tab-s.webp 1400w, img/bg-tab.webp 2560w" sizes="(max-aspect-ratio:16/9) 183svh, 103vw" alt="A tablet on a walnut shelf in low sun, its screen filled with six photos of furniture" fetchpriority="high"></picture>
+      <canvas aria-hidden="true"></canvas>
+      <i class="tab-v"></i>
+      <div class="tab-top" data-out><svg aria-hidden="true"><use href="#mark"/></svg><i></i><p>Stillwood</p></div>
+      <button class="tab-res" type="button" data-open="inquire" data-out><span>Reserve</span><svg aria-hidden="true"><use href="#arr"/></svg></button>
+      <div class="tab-copy">
+        <p class="tab-h" data-words data-out><span class="ln">Make it</span><span class="ln it">yours.</span></p>
+        <p class="tab-l" data-out><span>Your dream furniture,</span> <span>just a tap away.</span></p>
+        <a class="tab-go" href="#stillwood" data-dive data-out aria-label="Step inside"><i></i><span><svg aria-hidden="true"><use href="#arr"/></svg></span></a>
+      </div>
+    </div>
+    <div class="live" id="stillwood">
+      <div class="stage"><img src="img/bg-living.webp" srcset="img/bg-living-s.webp 1400w, img/bg-living.webp 2560w" sizes="(max-aspect-ratio:16/9) 178svh, 100vw" alt="Warm living room with a curved bouclé sofa, a round table and a rust arch in low sunlight"></div>
+      <i class="veil"></i>
+      <div class="hero-copy">
+        <p class="eyebrow">Furniture for modern living</p>
+        <i class="hair"></i>
+        <h1 aria-label="Stillwood"><span aria-hidden="true">STILLWOOD</span></h1>
+      </div>
+      <div class="stage front" aria-hidden="true"><img src="img/hero-front.webp" alt=""></div>
+      <a class="downarr" href="#intro" aria-label="Scroll to the next section"><svg aria-hidden="true"><use href="#down"/></svg></a>
+    </div>
+  </div></div>
+</section>
+
+<!-- 02: words only, on a plain page -->
+<section class="s plain idea cover light" id="intro">
+  <div class="pin"><div class="pane">
+    <div class="mid">
+      <div class="shape" data-up aria-hidden="true"><svg viewBox="0 0 240 150"><path class="body" d=""/><path class="det" d=""/></svg><i></i></div>
+      <h2 class="hl big" data-words><span class="ln">Designed for</span><span class="ln">the way you live.</span></h2>
+      <p class="lead" data-up>Thoughtful furniture that brings comfort, character and calm to modern spaces.</p>
+    </div>
+  </div></div>
+</section>
+
+<!-- 03 -->
+<section class="s coll cover" id="collections">
+  <div class="pin"><div class="pane">
+    <div class="bg"><picture><source media="(max-aspect-ratio:1/1)" srcset="img/bg-moody-p.webp"><img src="img/bg-moody.webp" srcset="img/bg-moody-s.webp 1400w, img/bg-moody.webp 2560w" sizes="100vw" alt="" loading="lazy" decoding="async"></picture></div>
+    <h2 class="hl" data-words>Collections</h2>
+    <p class="aside" data-up><span class="coll-line"></span></p>
+    <div class="deck" role="group" aria-label="Collections, five cards"></div>
+    <div class="dots" data-up></div>
+  </div></div>
+</section>
+
+<!-- 04: spaces, with one piece to look at in every room -->
+<section class="s rooms cover" id="spaces">
+  <div class="pin"><div class="pane">
+    <div class="rooms-img" aria-hidden="true"></div>
+    <canvas aria-hidden="true"></canvas>
+    <i class="veil"></i>
+    <h2 class="hl" data-words>Spaces</h2>
+    <ul class="rooms-list" data-up></ul>
+    <div class="rooms-p" data-up><h3 class="rooms-n" aria-live="polite"></h3><p class="rooms-l"></p><button class="lnk" type="button"><span>Explore</span><svg aria-hidden="true"><use href="#arr"/></svg></button></div>
+    <button class="thumb" type="button" data-up aria-label="Show the next room"><span class="thumb-in"></span><svg aria-hidden="true"><use href="#arr"/></svg></button>
+  </div></div>
+</section>
+
+<!-- 06 -->
+<section class="s work cover" id="work">
+  <div class="pin"><div class="pane">
+    <div class="glows" aria-hidden="true"></div>
+    <h2 class="hl" data-words>Our Work</h2>
+    <div class="flow" role="group" aria-label="Our work, five studies"></div>
+    <button class="rnd prev" type="button" aria-label="Previous study"><svg aria-hidden="true"><use href="#lt"/></svg></button>
+    <button class="rnd next" type="button" aria-label="Next study"><svg aria-hidden="true"><use href="#gt"/></svg></button>
+    <div class="work-t"><p class="work-name" aria-live="polite"></p><button class="lnk" type="button"><span>Open the study</span><svg aria-hidden="true"><use href="#arr"/></svg></button></div>
+    <div class="dots" data-up></div>
+  </div></div>
+</section>
+
+<!-- between 06 and 07: photographs -->
+<section class="s inter cover" id="rooms">
+  <div class="pin"><div class="pane">
+    <div class="fly">
+      <figure style="--x:-33;--y:-23;--w:21;--r:.92;--z:.70"><img src="img/f-stool.webp" alt="Three-legged wooden stool with a vase in morning sun" loading="lazy" decoding="async"><figcaption>Stool, holding a vase for now</figcaption></figure>
+      <figure style="--x:30;--y:-26;--w:17;--r:1.12;--z:.86"><img src="img/f-arm.webp" alt="Mustard armchair with worn oak arms" loading="lazy" decoding="async"><figcaption>Oak arms, forty years in</figcaption></figure>
+      <figure style="--x:-38;--y:24;--w:16;--r:1.14;--z:.94"><img src="img/f-vase.webp" alt="White rippled vase with dried palm leaves beside books" loading="lazy" decoding="async"><figcaption>Dried palm, plaster, paper</figcaption></figure>
+      <figure style="--x:37;--y:22;--w:22;--r:.634;--z:.74"><img src="img/f-tan.webp" alt="Tan sofa beside a vase of pampas grass" loading="lazy" decoding="async"><figcaption>Low sofa, saddle tan</figcaption></figure>
+      <figure style="--x:-9;--y:38;--w:14;--r:.93;--z:1"><img src="img/f-bowl.webp" alt="Wooden bowl with linen and bone-handled knives" loading="lazy" decoding="async"><figcaption>Turned bowl, linen</figcaption></figure>
+      <figure style="--x:6;--y:-39;--w:13;--r:1.09;--z:.98"><img src="img/f-velvet.webp" alt="Dark olive velvet chair on turned legs" loading="lazy" decoding="async"><figcaption>Olive velvet, brass-toned legs</figcaption></figure>
+    </div>
+    <div class="full"><img src="img/p-leather.webp" alt="Tan leather sofa under slanting window light" loading="lazy" decoding="async"><canvas aria-hidden="true"></canvas><i class="veil"></i></div>
+    <h2 class="hl big say"><span class="ln">Rooms you never</span><span class="ln">want to leave.</span></h2>
+    <div class="roll" aria-hidden="true">
+      <div class="roll-t"><b>Four o’clock light</b><b>A table for later</b><b>Room for everyone</b></div>
+      <div class="roll-p"><p>Leather warms up as the sun crosses the floor. So does everyone sitting on it.</p><p>Cane, clay and lamps turned down. The kind of place where one coffee becomes two.</p><p>Eight chairs, one long table and a plant that has seen every birthday.</p></div>
+      <div class="roll-n"><span><b>1</b><b>2</b><b>3</b></span><i></i><em>3</em></div>
+    </div>
+  </div></div>
+</section>
+
+<!-- the book -->
+<section class="s book cover light" id="book">
+  <div class="pin"><div class="pane">
+    <img class="leaves" src="img/leaves.webp" alt="" loading="lazy" decoding="async" aria-hidden="true">
+    <h2 class="hl" data-words>Rooms at rest</h2>
+    <p class="aside" data-up>A small book of quiet corners. Scroll, drag or tap a page to turn it.</p>
+    <canvas role="img" aria-label="The Stillwood book. An open book of furniture photographs, turned page by page."></canvas>
+    <div class="book-still" hidden></div>
+    <div class="book-nav" data-up><button class="rnd dark" type="button" aria-label="Previous page"><svg aria-hidden="true"><use href="#lt"/></svg></button><span class="book-n" aria-live="polite">Cover</span><button class="rnd dark" type="button" aria-label="Next page"><svg aria-hidden="true"><use href="#gt"/></svg></button></div>
+  </div></div>
+</section>
+
+<!-- 08: about, what it is made of and what people say, on one plain page -->
+<section class="s plain about cover" id="about">
+  <div class="pin"><div class="pane">
+    <div class="mid">
+      <h2 class="hl big" data-words>About Stillwood</h2>
+      <p class="lead" data-up>A modern furniture studio dedicated to timeless design, functional living and lasting quality.</p>
+      <button class="pill ghost" type="button" data-open="story" data-up><span>Our Story</span><svg aria-hidden="true"><use href="#arr"/></svg></button>
+    </div>
+    <ul class="vals" data-up>
+      <li><svg aria-hidden="true"><use href="#leaf"/></svg><b>Sustainable Materials</b><span>Oak, walnut and wool that grow back.</span></li>
+      <li><svg aria-hidden="true"><use href="#layers"/></svg><b>Precision Craftsmanship</b><span>Every joint cut and finished by hand.</span></li>
+      <li><svg aria-hidden="true"><use href="#loop"/></svg><b>Built for Longevity</b><span>Made to be repaired, not replaced.</span></li>
+    </ul>
+    <figure class="kind" data-up><blockquote></blockquote><figcaption><i></i><span></span><small>Sample quote</small></figcaption></figure>
+  </div></div>
+</section>
+</main>
+
+<footer class="s foot" id="home">
+  <div class="pane">
+    <svg class="foot-bg" viewBox="0 0 1600 800" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
+      <defs><linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe3b8" stop-opacity=".30"/><stop offset="1" stop-color="#ffe3b8" stop-opacity=".02"/></linearGradient></defs>
+      <g class="fs" style="--n:0"><path transform="translate(70 800) rotate(-36)" d="M0 0C64 -97.500 64 -280.800 0 -390C-64 -280.800 -64 -97.500 0 0Z"/><path transform="translate(70 800) rotate(-10)" d="M0 0C66 -107.500 66 -309.600 0 -430C-66 -309.600 -66 -107.500 0 0Z"/><path transform="translate(70 800) rotate(16)" d="M0 0C64 -102.500 64 -295.200 0 -410C-64 -295.200 -64 -102.500 0 0Z"/><path transform="translate(70 800) rotate(42)" d="M0 0C58 -82.500 58 -237.600 0 -330C-58 -237.600 -58 -82.500 0 0Z"/><path transform="translate(70 800) rotate(66)" d="M0 0C50 -60 50 -172.800 0 -240C-50 -172.800 -50 -60 0 0Z"/></g>
+      <g class="fs" style="--n:1"><path d="M612 800C566 796 548 762 560 722 570 690 604 684 614 662 620 648 616 634 608 620H672C664 634 660 648 666 662 676 684 710 690 720 722 732 762 714 796 668 800Z"/><path class="tw" d="M640 640C636 560 640 480 676 400M643 560C628 520 600 492 566 476M652 500C684 470 712 458 744 454"/><path transform="translate(676 404) rotate(18)" d="M0 0C24 -23 24 -66.200 0 -92C-24 -66.200 -24 -23 0 0Z"/><path transform="translate(664 440) rotate(-34)" d="M0 0C22 -19.500 22 -56.200 0 -78C-22 -56.200 -22 -19.500 0 0Z"/><path transform="translate(668 430) rotate(62)" d="M0 0C20 -18.500 20 -53.300 0 -74C-20 -53.300 -20 -18.500 0 0Z"/><path transform="translate(568 478) rotate(-62)" d="M0 0C21 -19 21 -54.700 0 -76C-21 -54.700 -21 -19 0 0Z"/><path transform="translate(590 490) rotate(-8)" d="M0 0C18 -16 18 -46.100 0 -64C-18 -46.100 -18 -16 0 0Z"/><path transform="translate(742 455) rotate(78)" d="M0 0C21 -19.500 21 -56.200 0 -78C-21 -56.200 -21 -19.500 0 0Z"/><path transform="translate(706 462) rotate(30)" d="M0 0C18 -15.500 18 -44.600 0 -62C-18 -44.600 -18 -15.500 0 0Z"/><path transform="translate(646 520) rotate(-52)" d="M0 0C17 -15 17 -43.200 0 -60C-17 -43.200 -17 -15 0 0Z"/></g>
+      <g class="fs" style="--n:2"><path transform="translate(770 436) scale(2.600)" d="M120 124H52L50 140H40L38 124H30C21 124 15 118 15 109V77C15 66 22 59 32 59 38 59 44 61 48 66V42C48 29 57 20 70 20H170C183 20 192 29 192 42V66C196 61 202 59 208 59 218 59 225 66 225 77V109C225 118 219 124 210 124H202L200 140H190L188 124Z"/></g>
+      <path class="beam" d="M976 330H1184L1400 800H760Z" fill="url(#beam)"/>
+      <g class="fs" style="--n:3"><path class="pole" d="M1452 790V356C1452 214 1352 132 1236 132 1146 132 1092 176 1082 246"/><path d="M976 330C976 270 1020 234 1080 234 1140 234 1184 270 1184 330Z"/><path d="M1376 800C1376 786 1406 780 1452 780 1498 780 1528 786 1528 800Z"/></g>
+    </svg>
+    <div class="foot-arch" aria-hidden="true"><svg><use href="#mark"/></svg><p>STILLWOOD</p></div>
+    <div class="foot-m">
+      <h2 class="hl big" data-words><span class="ln">Bring Stillwood</span><span class="ln">home.</span></h2>
+      <button class="pill lg" type="button" data-open="inquire" data-up><span>Inquire now</span><svg aria-hidden="true"><use href="#arr"/></svg></button>
+      <p class="foot-note" data-up>Concept brand. The pieces, studies and quotes are samples.</p>
+    </div>
+    <nav class="foot-n" aria-label="Footer" data-up>
+      <ul><li><a href="#collections">Collections</a></li><li><a href="#spaces">Spaces</a></li><li><a href="#work">Our Work</a></li><li><a href="#about">About</a></li></ul>
+      <ul><li><button type="button" data-open="care">Care</button></li><li><button type="button" data-open="faqs">FAQs</button></li><li><button type="button" data-soc="Instagram">Instagram</button></li><li><button type="button" data-soc="Pinterest">Pinterest</button></li></ul>
+    </nav>
+    <div class="foot-b"><p class="by">Concept website developed by <b>Shripaad Koduri</b>, <a href="tel:+917893155092">+91 78931 55092</a></p><span>Design and code © 2026 Shripaad Koduri. All rights reserved.</span><button type="button" data-open="credits">Photo credits</button><a href="#top">Back to top</a></div>
+  </div>
+</footer>
+
+<dialog class="menu" aria-label="Menu"><button class="x" type="button" data-close aria-label="Close"><svg aria-hidden="true"><use href="#ex"/></svg></button><nav><a href="#collections">Collections</a><a href="#spaces">Spaces</a><a href="#work">Our Work</a><a href="#about">About</a></nav><p>Furniture for modern living</p></dialog>
+<dialog class="drawer" aria-labelledby="dr-t"><div class="drawer-in" data-lenis-prevent><button class="x" type="button" data-close aria-label="Close"><svg aria-hidden="true"><use href="#ex"/></svg></button><div class="drawer-c"></div></div></dialog>
+<dialog class="page" aria-labelledby="pg-t"><div class="page-half a"></div><div class="page-half b"></div><div class="page-in" data-lenis-prevent tabindex="-1"></div><button class="x" type="button" data-close aria-label="Close"><svg aria-hidden="true"><use href="#ex"/></svg></button></dialog>
+<p class="toast" role="status"></p>
+<div class="cur" aria-hidden="true"><span></span></div>
+
+<script src="vendor/lenis.min.js"></script>
+<script type="module" src="main.js"></script>
+</body>
+</html>
