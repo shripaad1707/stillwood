@@ -11,7 +11,7 @@ const mod = (a, n) => ((a % n) + n) % n, icon = n => `<svg aria-hidden="true"><u
 const E = 'cubic-bezier(.16,1,.3,1)', IO = 'cubic-bezier(.76,0,.2,1)';
 const V = { y: 0, w: innerWidth, h: innerHeight, mx: 0, my: 0, tx: 0, ty: 0, open: 0, dir: 0 };
 
-const lenis = MO && window.Lenis ? new window.Lenis({ duration: 1.15, easing: t => 1 - Math.pow(1 - t, 3.2), smoothWheel: true, smoothKeyboard: true, virtualScroll: e => steerBy(e), autoRaf: false, anchors: false }) : null;
+const lenis = MO && window.Lenis ? new window.Lenis({ respectReducedMotion: false, duration: 1.15, easing: t => 1 - Math.pow(1 - t, 3.2), smoothWheel: true, smoothKeyboard: true, virtualScroll: e => steerBy(e), autoRaf: false, anchors: false }) : null;
 
 /* ---------- words */
 function words(el, d = 0) {

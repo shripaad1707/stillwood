@@ -32,8 +32,8 @@
 <link rel="preload" href="fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="styles.css">
 <script>
-// motion only when the visitor allows it; if the page script ever fails, everything is simply shown
-(function(h){h.classList.add('js');if(!matchMedia('(prefers-reduced-motion: reduce)').matches){h.classList.add('mo');if(!(scrollY>40))h.classList.add('opening');setTimeout(function(){if(!window.__ok)h.classList.remove('js','mo','opening')},7000)}})(document.documentElement)
+// everyone gets the motion, also when the computer's own animations are switched off; if the page script ever fails, everything is simply shown
+(function(h){h.classList.add('js','mo');if(!(scrollY>40))h.classList.add('opening');setTimeout(function(){if(!window.__ok)h.classList.remove('js','mo','opening')},7000)})(document.documentElement)
 </script>
 </head>
 <body>
